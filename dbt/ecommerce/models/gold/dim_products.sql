@@ -1,0 +1,20 @@
+{{ config(
+    materialized='incremental',
+    unique_key='product_id'
+) }}
+
+SELECT
+    product_id,
+    product_category_name,
+    product_weight_g,
+    product_length_cm,
+    product_height_cm,
+    product_width_cm
+
+FROM {{ ref('silver_products') }}
+
+{% if is_incremental() %}
+WHERE product_id NOT IN (
+    SELECT product_id FROM {{ this }}
+)
+{% endif %}

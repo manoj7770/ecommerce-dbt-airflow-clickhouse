@@ -1,0 +1,13 @@
+
+
+============================== 16:19:06.302606 | 691ee10d-1bd5-419d-85cf-a05ff47fb6e5 ==============================
+[0m16:19:06.302606 [info ] [MainThread]: Running with dbt=1.11.11
+[0m16:19:06.305602 [debug] [MainThread]: running dbt with arguments {'use_experimental_parser': 'False', 'target_path': 'None', 'log_format': 'default', 'partial_parse': 'True', 'log_cache_events': 'False', 'version_check': 'True', 'write_json': 'True', 'fail_fast': 'False', 'introspect': 'True', 'printer_width': '80', 'send_anonymous_usage_stats': 'False', 'quiet': 'False', 'invocation_command': 'dbt run --select mart_sales_by_month', 'profiles_dir': '/home/user/.dbt', 'indirect_selection': 'eager', 'no_print': 'None', 'use_colors': 'True', 'warn_error': 'None', 'debug': 'False', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'empty': 'False', 'cache_selected_only': 'False', 'static_parser': 'True'}
+[0m16:19:06.306169 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/user/Desktop/clickhouse_olap_project/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m16:19:06.307058 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.047439184, "process_in_blocks": "0", "process_kernel_time": 0.038993, "process_mem_max_rss": "99376", "process_out_blocks": "8", "process_user_time": 0.851854}
+[0m16:19:06.307549 [debug] [MainThread]: Command `dbt run` failed at 16:19:06.307441 after 0.05 seconds
+[0m16:19:06.307924 [debug] [MainThread]: Flushing usage events

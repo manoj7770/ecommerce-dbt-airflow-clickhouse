@@ -1,0 +1,101 @@
+
+
+============================== 13:41:09.551775 | 01e0bf04-59a2-4c2e-8da5-2fe9406eaec2 ==============================
+[0m13:41:09.551775 [info ] [MainThread]: Running with dbt=1.11.11
+[0m13:41:09.554048 [debug] [MainThread]: running dbt with arguments {'log_path': 'logs', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt init ecommerce', 'cache_selected_only': 'False', 'quiet': 'False', 'debug': 'False', 'indirect_selection': 'eager', 'use_colors': 'True', 'no_print': 'None', 'send_anonymous_usage_stats': 'False', 'write_json': 'True', 'warn_error': 'None', 'static_parser': 'True', 'log_cache_events': 'False', 'profiles_dir': '/home/user/.dbt', 'log_format': 'default', 'partial_parse': 'True', 'empty': 'None', 'printer_width': '80', 'introspect': 'True'}
+[0m13:41:09.562060 [debug] [MainThread]: Starter project path: /home/user/Desktop/clickhouse_olap_project/clickhouse/lib/python3.10/site-packages/dbt/include/starter_project
+[0m13:41:09.563163 [info ] [MainThread]: 
+Your new dbt project "ecommerce" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m13:41:09.563482 [info ] [MainThread]: Setting up your profile.
+[0m13:41:18.123125 [info ] [MainThread]: No sample profile found for clickhouse.
+[0m13:41:18.123993 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 8.622806, "process_in_blocks": "560", "process_kernel_time": 0.053921, "process_mem_max_rss": "99844", "process_out_blocks": "72", "process_user_time": 0.925647}
+[0m13:41:18.124399 [debug] [MainThread]: Command `dbt init` succeeded at 13:41:18.124324 after 8.62 seconds
+[0m13:41:18.124700 [debug] [MainThread]: Flushing usage events
+
+
+============================== 13:43:23.983852 | fc0956eb-6f4e-44b8-a87f-9b9c3646b543 ==============================
+[0m13:43:23.983852 [info ] [MainThread]: Running with dbt=1.11.11
+[0m13:43:23.986924 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'fail_fast': 'False', 'printer_width': '80', 'quiet': 'False', 'write_json': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'use_experimental_parser': 'False', 'empty': 'None', 'send_anonymous_usage_stats': 'False', 'target_path': 'None', 'cache_selected_only': 'False', 'invocation_command': 'dbt debug', 'log_cache_events': 'False', 'profiles_dir': '/home/user/.dbt', 'no_print': 'None', 'partial_parse': 'True', 'warn_error': 'None', 'static_parser': 'True', 'version_check': 'True', 'debug': 'False', 'indirect_selection': 'eager', 'use_colors': 'True'}
+[0m13:43:23.994131 [info ] [MainThread]: dbt version: 1.11.11
+[0m13:43:23.994583 [info ] [MainThread]: python version: 3.10.12
+[0m13:43:23.994966 [info ] [MainThread]: python path: /home/user/Desktop/clickhouse_olap_project/clickhouse/bin/python3
+[0m13:43:23.995310 [info ] [MainThread]: os info: Linux-6.8.0-111-generic-x86_64-with-glibc2.35
+[0m13:43:23.999699 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.postgres'
+[0m13:43:24.042819 [info ] [MainThread]: Using profiles dir at /home/user/.dbt
+[0m13:43:24.043215 [info ] [MainThread]: Using profiles.yml file at /home/user/.dbt/profiles.yml
+[0m13:43:24.043464 [info ] [MainThread]: Using dbt_project.yml file at /home/user/Desktop/clickhouse_olap_project/dbt/dbt_project.yml
+[0m13:43:24.043692 [info ] [MainThread]: Configuration:
+[0m13:43:24.043892 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m13:43:24.044087 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:43:24.044305 [info ] [MainThread]: Required dependencies:
+[0m13:43:24.044551 [debug] [MainThread]: Executing "git --help"
+[0m13:43:24.052072 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:43:24.052648 [debug] [MainThread]: STDERR: "b''"
+[0m13:43:24.052981 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:43:24.053323 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:43:24.053727 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m13:43:24.054058 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "warehouse_dbt", target "dev" invalid: Runtime Error
+    Could not find adapter type postgres!
+
+
+[0m13:43:24.054375 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </home/user/Desktop/clickhouse_olap_project/dbt/dbt_project.yml> not found
+
+[0m13:43:24.055261 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.11685774, "process_in_blocks": "0", "process_kernel_time": 0.053991, "process_mem_max_rss": "101000", "process_out_blocks": "16", "process_user_time": 0.959843}
+[0m13:43:24.055780 [debug] [MainThread]: Command `dbt debug` failed at 13:43:24.055675 after 0.12 seconds
+[0m13:43:24.056149 [debug] [MainThread]: Flushing usage events
+
+
+============================== 13:43:44.738602 | 26784b3a-c30b-4edc-ae75-e7cbfc078428 ==============================
+[0m13:43:44.738602 [info ] [MainThread]: Running with dbt=1.11.11
+[0m13:43:44.740475 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'profiles_dir': '/home/user/.dbt', 'log_path': 'logs', 'version_check': 'True', 'log_format': 'default', 'no_print': 'None', 'empty': 'None', 'printer_width': '80', 'send_anonymous_usage_stats': 'False', 'use_colors': 'True', 'quiet': 'False', 'static_parser': 'True', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'target_path': 'None', 'cache_selected_only': 'False', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'write_json': 'True', 'partial_parse': 'True', 'debug': 'False'}
+[0m13:43:44.745164 [info ] [MainThread]: dbt version: 1.11.11
+[0m13:43:44.745443 [info ] [MainThread]: python version: 3.10.12
+[0m13:43:44.745665 [info ] [MainThread]: python path: /home/user/Desktop/clickhouse_olap_project/clickhouse/bin/python3
+[0m13:43:44.745869 [info ] [MainThread]: os info: Linux-6.8.0-111-generic-x86_64-with-glibc2.35
+[0m13:43:44.749132 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.postgres'
+[0m13:43:44.796715 [info ] [MainThread]: Using profiles dir at /home/user/.dbt
+[0m13:43:44.797166 [info ] [MainThread]: Using profiles.yml file at /home/user/.dbt/profiles.yml
+[0m13:43:44.797516 [info ] [MainThread]: Using dbt_project.yml file at /home/user/Desktop/clickhouse_olap_project/dbt/dbt_project.yml
+[0m13:43:44.797821 [info ] [MainThread]: Configuration:
+[0m13:43:44.798101 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m13:43:44.798350 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:43:44.798593 [info ] [MainThread]: Required dependencies:
+[0m13:43:44.798842 [debug] [MainThread]: Executing "git --help"
+[0m13:43:44.800715 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:43:44.801286 [debug] [MainThread]: STDERR: "b''"
+[0m13:43:44.801738 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:43:44.802177 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:43:44.802693 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m13:43:44.803117 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "warehouse_dbt", target "dev" invalid: Runtime Error
+    Could not find adapter type postgres!
+
+
+[0m13:43:44.803544 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </home/user/Desktop/clickhouse_olap_project/dbt/dbt_project.yml> not found
+
+[0m13:43:44.804537 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.1087818, "process_in_blocks": "0", "process_kernel_time": 0.04107, "process_mem_max_rss": "101008", "process_out_blocks": "24", "process_user_time": 0.905549}
+[0m13:43:44.805105 [debug] [MainThread]: Command `dbt debug` failed at 13:43:44.804985 after 0.11 seconds
+[0m13:43:44.805567 [debug] [MainThread]: Flushing usage events
